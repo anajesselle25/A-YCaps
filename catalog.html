@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0a1428">
+  <title>Catálogo — A&Y Caps</title>
+  <meta name="description" content="Explora todas las gorras A&Y Caps: snapbacks, truckers, dad hats y 5-panels. Filtra por categoría, color y precio.">
+  <link rel="icon" href="assets/img/logo1.jpeg" type="image/jpeg">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="catalog">
+
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+
+  <div class="announcement">Devoluciones 30 días</div>
+
+  <header class="site-header">
+    <div class="container header__inner">
+      <a class="brand" href="index.html">
+        <img src="assets/img/logo1.jpeg" alt="Logo de A&Y Caps" width="40" height="40" class="brand__mark" aria-hidden="true">
+        <span class="brand__word">A&YCaps<span class="brand__dot">.</span></span>
+      </a>
+
+      <nav class="nav" aria-label="Navegación principal">
+        <a class="nav__link" href="index.html">Inicio</a>
+        <a class="nav__link" href="catalog.html" aria-current="page">Catálogo</a>
+        <a class="nav__link" href="https://wa.me/584120000000?text=Hola%20A%26Y%20Caps%2C%20quisiera%20m%C3%A1s%20informaci%C3%B3n." target="_blank" rel="noopener noreferrer">Contacto</a>
+      </nav>
+
+      <div class="header__actions">
+        <form class="search" role="search" action="catalog.html" method="get">
+          <label class="sr-only" for="header-search">Buscar gorras</label>
+          <input class="search__input" id="header-search" type="search" name="q" placeholder="Buscar gorras…" autocomplete="off">
+          <button class="search__btn" type="submit" aria-label="Buscar">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          </button>
+        </form>
+
+        <a class="icon-btn" data-cart-link href="cart.html" aria-label="Carrito, vacío">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.7 13.4a2 2 0 0 0 2 1.6h9.7a2 2 0 0 0 2-1.6L23 6H6"/></svg>
+          <span class="cart-count" data-cart-count hidden>0</span>
+        </a>
+
+        <button class="icon-btn nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="mobile-nav" aria-label="Abrir menú">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Navegación móvil" hidden>
+      <a class="mobile-nav__link" href="index.html">Inicio</a>
+      <a class="mobile-nav__link" href="catalog.html" aria-current="page">Catálogo</a>
+      <a class="mobile-nav__link" href="https://wa.me/584120000000?text=Hola%20A%26Y%20Caps%2C%20quisiera%20m%C3%A1s%20informaci%C3%B3n." target="_blank" rel="noopener noreferrer">Contacto</a>
+      <form class="search" role="search" action="catalog.html" method="get">
+        <label class="sr-only" for="mobile-search">Buscar gorras</label>
+        <input class="search__input" id="mobile-search" type="search" name="q" placeholder="Buscar gorras…" autocomplete="off">
+        <button class="search__btn" type="submit" aria-label="Buscar">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        </button>
+      </form>
+    </nav>
+  </header>
+
+  <main id="main">
+    <div class="container">
+      <nav aria-label="Migas de pan">
+        <ol class="breadcrumb">
+          <li><a href="index.html">Inicio</a></li>
+          <li><span aria-current="page">Catálogo</span></li>
+        </ol>
+      </nav>
+
+      <header class="page-head">
+        <p class="eyebrow"><span class="dot"></span> A&Y Caps · En stock</p>
+        <h1 class="page-head__title">Catálogo</h1>
+        <p class="page-head__lead">Snapbacks, truckers, dad hats y 5-panels. Filtra por lo que buscas y añade al carrito sin salir de la página.</p>
+      </header>
+
+      <div class="catalog">
+        <aside class="catalog__sidebar" aria-label="Filtros del catálogo">
+          <div data-filters-desktop></div>
+        </aside>
+
+        <section class="catalog__main" aria-labelledby="catalog-title">
+          <h2 class="sr-only" id="catalog-title">Productos</h2>
+
+          <div class="toolbar">
+            <p class="toolbar__count" id="catalog-count" role="status" aria-live="polite">Cargando productos…</p>
+
+            <button class="btn btn--sm filters-toggle" type="button" data-open-filters>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 5h16M7 12h10M10 19h4"/></svg>
+              Filtros
+            </button>
+
+            <div class="toolbar__group">
+              <label class="toolbar__label" for="catalog-search">Buscar</label>
+              <input class="field__input" id="catalog-search" type="search" name="q" placeholder="Nombre, color…" autocomplete="off">
+            </div>
+
+            <div class="toolbar__group">
+              <label class="toolbar__label" for="catalog-sort">Ordenar</label>
+              <select class="select" id="catalog-sort" data-filter="sort">
+                <option value="price-asc">Precio: menor a mayor</option>
+                <option value="price-desc">Precio: mayor a menor</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="active-filters" id="active-filters"></div>
+
+          <div class="product-grid" id="catalog-grid" aria-busy="true"></div>
+          <div class="empty" id="catalog-empty" hidden></div>
+
+          <noscript><p class="noscript-note">Activa JavaScript para ver y filtrar el catálogo.</p></noscript>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a class="brand" href="index.html">
+            <img src="assets/img/logo1.jpeg" alt="Logo de A&Y Caps" width="40" height="40" class="brand__mark" aria-hidden="true">
+            <span class="brand__word">A&YCaps<span class="brand__dot">.</span></span>
+          </a>
+          <p class="footer__about">Gorras de edición limitada para gente que no espera el próximo drop para usarlo.</p>
+        </div>
+        <div>
+          <h2 class="footer__title">Tienda</h2>
+          <ul class="footer__list">
+            <li><a href="catalog.html">Todo el catálogo</a></li>
+            <li><a href="catalog.html?cat=snapback">Snapbacks</a></li>
+            <li><a href="catalog.html?cat=trucker">Truckers</a></li>
+            <li><a href="catalog.html?cat=dad-hat">Dad hats</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="footer__title">Ayuda</h2>
+          <ul class="footer__list">
+            <li><a href="https://wa.me/584120000000?text=Hola%20A%26Y%20Caps%2C%20quisiera%20m%C3%A1s%20informaci%C3%B3n." target="_blank" rel="noopener noreferrer">WhatsApp directo</a></li>
+            <li><a href="cart.html">Mi carrito</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="footer__title">Legal</h2>
+          <ul class="footer__list">
+            <li><a href="#">Términos</a></li>
+            <li><a href="#">Privacidad</a></li>
+            <li><a href="#">Cookies</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>© <span data-year>2026</span> Ana Diaz.</p>
+        <div class="socials">
+          <a href="#" aria-label="A&Y Caps en Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg></a>
+          <a href="#" aria-label="A&Y Caps en X"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 4l16 16M20 4L4 20"/></svg></a>
+          <a href="#" aria-label="A&Y Caps en TikTok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 4c.4 3 2.2 4.8 5 5v3c-2 0-3.7-.7-5-1.9V15a6 6 0 1 1-6-6v3a3 3 0 1 0 3 3V4h3Z"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Botón flotante WhatsApp -->
+  <a class="wa-float" href="https://wa.me/584120000000?text=Hola%20A%26Y%20Caps%2C%20quisiera%20m%C3%A1s%20informaci%C3%B3n." target="_blank" rel="noopener noreferrer" aria-label="Contactar por WhatsApp">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+    </svg>
+    <span class="wa-float__label">WhatsApp</span>
+  </a>
+
+  <!-- Drawer de filtros (móvil) -->
+  <dialog class="drawer" id="filters-dialog" aria-labelledby="filters-title">
+    <div class="drawer__inner">
+      <div class="drawer__head">
+        <h2 class="drawer__title" id="filters-title">Filtros</h2>
+        <button class="icon-btn" type="button" data-close-filters aria-label="Cerrar filtros">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+      <div data-filters-mobile></div>
+      <div class="drawer__foot">
+        <button class="btn btn--primary" type="button" data-apply-filters>Ver <span data-filter-count>0</span> productos</button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Modal vista rápida -->
+  <dialog class="modal" id="quick-view" aria-labelledby="qv-title">
+    <button class="icon-btn modal__close" type="button" data-qv-close aria-label="Cerrar vista rápida">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+    </button>
+    <div class="modal__grid">
+      <div class="modal__media">
+        <img id="qv-img" src="assets/img/cap-negro.svg" alt="" width="400" height="400">
+      </div>
+      <div class="modal__body">
+        <p class="eyebrow" id="qv-cat"></p>
+        <h2 class="modal__title" id="qv-title">Vista rápida</h2>
+        <p class="modal__price" id="qv-price"></p>
+        <p class="modal__desc" id="qv-desc"></p>
+        <fieldset class="sizes" id="qv-sizes"></fieldset>
+        <div class="modal__actions">
+          <div class="qty" id="qv-qty">
+            <button class="qty__btn" type="button" data-qty-minus aria-label="Quitar una unidad">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14"/></svg>
+            </button>
+            <input class="qty__input" type="number" min="1" max="10" value="1" aria-label="Cantidad">
+            <button class="qty__btn" type="button" data-qty-plus aria-label="Añadir una unidad">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+            </button>
+          </div>
+          <button class="btn btn--primary" type="button" data-qv-add>Añadir</button>
+        </div>
+        <a class="section__link" id="qv-link" href="catalog.html">Ver ficha completa
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </div>
+    </div>
+  </dialog>
+
+  <div class="toasts" id="toasts" role="status" aria-live="polite"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,24 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Gorra VOLT Night Run snapback en color grafito">
+  <defs>
+    <radialGradient id="g" cx="50%" cy="38%" r="62%">
+      <stop offset="0%" stop-color="#7A7A86" stop-opacity=".2"/>
+      <stop offset="100%" stop-color="#0E1A36" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="400" fill="#0E1A36"/>
+  <rect width="400" height="400" fill="url(#g)"/>
+  <g>
+    <ellipse cx="200" cy="322" rx="122" ry="15" fill="#000" opacity=".3"/>
+    <path d="M96 246C96 150 142 98 200 98s104 52 104 148Z" fill="#4A4A52"/>
+    <path d="M200 98c20 0 38 6 54 17-30 10-52 47-52 131H96C96 150 142 98 200 98Z" fill="#7A7A86" opacity=".12"/>
+    <path d="M200 104v142M142 246c0-80 20-130 58-142M258 246c0-80-20-130-58-142" fill="none" stroke="#2F6FED" stroke-width="3" opacity=".5"/>
+    <circle cx="200" cy="100" r="10" fill="#2F6FED"/>
+    <circle cx="160" cy="170" r="5" fill="#2F6FED" opacity=".6"/>
+    <circle cx="240" cy="170" r="5" fill="#2F6FED" opacity=".6"/>
+    <path d="M64 246c58 74 214 74 272 0-30 18-66 27-136 27s-106-9-136-27Z" fill="#4A4A52"/>
+    <path d="M64 246c58 74 214 74 272 0" fill="none" stroke="#7A7A86" stroke-width="3" opacity=".5"/>
+    <path d="M78 258c44 38 200 38 244 0" fill="none" stroke="#2F6FED" stroke-width="3" opacity=".35"/>
+    <path d="M112 246c50 34 126 34 176 0" fill="none" stroke="#F5B301" stroke-width="2" opacity=".45"/>
+    <text x="200" y="356" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-size="22" letter-spacing="8" fill="#F5B301" opacity=".9">VOLT</text>
+  </g>
+</svg>

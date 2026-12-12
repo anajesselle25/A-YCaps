@@ -1,0 +1,161 @@
+[
+  {
+    "id": "volt-classic",
+    "name": "VOLT Classic 6-Panel",
+    "price": 34.99,
+    "compareAt": null,
+    "color": "Negro",
+    "colorHex": "#1c1c1e",
+    "category": "6-panel",
+    "badge": "Best seller",
+    "image": "assets/img/cap-negro.svg",
+    "alt": "Gorra VOLT Classic de 6 paneles en color negro",
+    "description": "La silueta que empezó todo. Seis paneles de sarga de algodón, perfil bajo y cierre ajustable para un calce limpio todos los días.",
+    "details": [
+      "Sarga de algodón 100% (260 g)",
+      "6 paneles con ojales bordados",
+      "Cierre metálico ajustable",
+      "Logo VOLT bordado en el frente"
+    ],
+    "sizes": [
+      "Ajustable"
+    ],
+    "rating": 4.8,
+    "reviews": 126,
+    "stock": 18,
+    "createdAt": "2026-02-10"
+  },
+  {
+    "id": "neon-grid",
+    "name": "Neon Grid Trucker",
+    "price": 39.99,
+    "compareAt": null,
+    "color": "Azul",
+    "colorHex": "#2f6fed",
+    "category": "trucker",
+    "badge": "Nuevo",
+    "image": "assets/img/cap-lima.svg",
+    "alt": "Gorra VOLT Neon Grid trucker en color azul",
+    "description": "Trucker de malla con frente estructurado y detalles reflectantes. Pensada para el drop SS26 y para que te vean desde la otra cuadra.",
+    "details": [
+      "Frente de poliéster, espalda de malla",
+      "Detalles reflectantes 3M",
+      "Cierre snapback ajustable",
+      "Visera precurvada"
+    ],
+    "sizes": [
+      "Ajustable"
+    ],
+    "rating": 4.9,
+    "reviews": 84,
+    "stock": 9,
+    "createdAt": "2026-09-18"
+  },
+  {
+    "id": "static-wave",
+    "name": "Static Wave 5-Panel",
+    "price": 37.5,
+    "compareAt": null,
+    "color": "Dorado",
+    "colorHex": "#f5b301",
+    "category": "5-panel",
+    "badge": "Drop limitado",
+    "image": "assets/img/cap-violeta.svg",
+    "alt": "Gorra VOLT Static Wave de 5 paneles en color dorado",
+    "description": "Cinco paneles, corona blanda y una onda bordada que no se repite. Edición de 200 piezas numeradas.",
+    "details": [
+      "Nylon ripstop liviano",
+      "Bordado frontal tono sobre tono",
+      "Corona desestructurada",
+      "Edición numerada de 200 piezas"
+    ],
+    "sizes": [
+      "Ajustable",
+      "S/M"
+    ],
+    "rating": 4.7,
+    "reviews": 58,
+    "stock": 6,
+    "createdAt": "2026-08-02"
+  },
+  {
+    "id": "night-run",
+    "name": "Night Run Snapback",
+    "price": 42,
+    "compareAt": 48,
+    "color": "Grafito",
+    "colorHex": "#4a4a52",
+    "category": "snapback",
+    "badge": "Últimas piezas",
+    "image": "assets/img/cap-grafito.svg",
+    "alt": "Gorra VOLT Night Run snapback en color grafito",
+    "description": "Perfil alto, visera plana y interior con banda antisudor. La gorra de las noches largas y los cierres tarde.",
+    "details": [
+      "Mezcla de algodón y poliéster",
+      "Visera plana con borde cosido",
+      "Banda interior antisudor",
+      "Snapback de 7 posiciones"
+    ],
+    "sizes": [
+      "S/M",
+      "L/XL"
+    ],
+    "rating": 4.6,
+    "reviews": 93,
+    "stock": 4,
+    "createdAt": "2025-11-20"
+  },
+  {
+    "id": "acid-wash",
+    "name": "Acid Wash Dad Hat",
+    "price": 36,
+    "compareAt": 42,
+    "color": "Hueso",
+    "colorHex": "#efe9da",
+    "category": "dad-hat",
+    "badge": "Best seller",
+    "image": "assets/img/cap-hueso.svg",
+    "alt": "Gorra VOLT Acid Wash dad hat en color hueso",
+    "description": "Lavado ácido suave, corona baja y visera curva. Se ve mejor mientras más la usas.",
+    "details": [
+      "Algodón lavado a la piedra",
+      "Corona baja desestructurada",
+      "Visera curva",
+      "Hebilla metálica ajustable"
+    ],
+    "sizes": [
+      "Ajustable"
+    ],
+    "rating": 4.8,
+    "reviews": 211,
+    "stock": 22,
+    "createdAt": "2025-06-14"
+  },
+  {
+    "id": "court-logo",
+    "name": "Court Logo Snapback",
+    "price": 44.99,
+    "compareAt": null,
+    "color": "Blanco",
+    "colorHex": "#f7f7f5",
+    "category": "snapback",
+    "badge": "Pro",
+    "image": "assets/img/cap-blanco.svg",
+    "alt": "Gorra VOLT Court Logo snapback en color blanco con detalles azul",
+    "description": "Colaboración de cancha: twill blanco, logo azul y un calce estructurado que aguanta el ritmo.",
+    "details": [
+      "Twill de algodón premium",
+      "Logo bordado en 3D",
+      "Corona estructurada de 6 paneles",
+      "Snapback metálico"
+    ],
+    "sizes": [
+      "S/M",
+      "L/XL"
+    ],
+    "rating": 4.9,
+    "reviews": 47,
+    "stock": 11,
+    "createdAt": "2026-10-01"
+  }
+]

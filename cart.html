@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0a1428">
+  <title>Carrito — A&Y Caps</title>
+  <meta name="description" content="Revisa tu carrito A&Y Caps y ajusta cantidades antes de pedir por WhatsApp.">
+  <link rel="icon" href="assets/img/logo.jpeg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="cart">
+
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+
+  <div class="announcement">Devoluciones 30 días</div>
+
+  <header class="site-header">
+    <div class="container header__inner">
+      <a class="brand" href="index.html">
+        <img src="assets/img/logo.jpeg" alt="Logo de A&Y Caps" width="40" height="40" class="brand__mark" aria-hidden="true">
+        <span class="brand__word">A&YCaps<span class="brand__dot">.</span></span>
+      </a>
+
+      <nav class="nav" aria-label="Navegación principal">
+        <a class="nav__link" href="index.html">Inicio</a>
+        <a class="nav__link" href="catalog.html">Catálogo</a>
+        <a class="nav__link" href="https://wa.me/584120000000?text=Hola%20A%26Y%20Caps%2C%20quisiera%20m%C3%A1s%20informaci%C3%B3n." target="_blank" rel="noopener noreferrer">Contacto</a>
+      </nav>
+
+      <div class="header__actions">
+        <form class="search" role="search" action="catalog.html" method="get">
+          <label class="sr-only" for="header-search">Buscar gorras</label>
+          <input class="search__input" id="header-search" type="search" name="q" placeholder="Buscar gorras…" autocomplete="off">
+          <button class="search__btn" type="submit" aria-label="Buscar">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          </button>
+        </form>
+
+        <a class="icon-btn" data-cart-link href="cart.html" aria-label="Carrito, vacío" aria-current="page">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.7 13.4a2 2 0 0 0 2 1.6h9.7a2 2 0 0 0 2-1.6L23 6H6"/></svg>
+          <span class="cart-count" data-cart-count hidden>0</span>
+        </a>
+
+        <button class="icon-btn nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="mobile-nav" aria-label="Abrir menú">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Navegación móvil" hidden>
+      <a class="mobile-nav__link" href="index.html">Inicio</a>
+      <a class="mobile-nav__link" href="catalog.html">Catálogo</a>
+      <a class="mobile-nav__link" href="https://wa.me/584120000000?text=Hola%20A%26Y%20Caps%2C%20quisiera%20m%C3%A1s%20informaci%C3%B3n." target="_blank" rel="noopener noreferrer">Contacto</a>
+      <form class="search" role="search" action="catalog.html" method="get">
+        <label class="sr-only" for="mobile-search">Buscar gorras</label>
+        <input class="search__input" id="mobile-search" type="search" name="q" placeholder="Buscar gorras…" autocomplete="off">
+        <button class="search__btn" type="submit" aria-label="Buscar">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        </button>
+      </form>
+    </nav>
+  </header>
+
+  <main id="main">
+    <div class="container">
+      <nav aria-label="Migas de pan">
+        <ol class="breadcrumb">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="catalog.html">Catálogo</a></li>
+          <li><span aria-current="page">Carrito</span></li>
+        </ol>
+      </nav>
+
+      <header class="page-head">
+        <p class="eyebrow"><span class="dot"></span> Paso 1 de 1</p>
+        <h1 class="page-head__title">Tu carrito</h1>
+        <p class="page-head__lead">Revisa tallas y cantidades antes de enviar tu pedido por WhatsApp.</p>
+      </header>
+
+      <div class="cart-layout" id="cart-layout" hidden>
+        <section aria-labelledby="cart-items-title">
+          <h2 class="sr-only" id="cart-items-title">Productos en el carrito</h2>
+          <ul class="cart-items" id="cart-items"></ul>
+          <p class="cart-continue">
+            <a class="section__link" href="catalog.html">← Seguir comprando</a>
+          </p>
+        </section>
+
+        <aside class="summary" aria-labelledby="cart-summary-title">
+          <h2 class="summary__title" id="cart-summary-title">Resumen del pedido</h2>
+          <p class="summary__note" id="cart-count-label">0 artículos</p>
+
+          <div class="summary__row">
+            <span>Subtotal</span>
+            <span id="cart-subtotal">$0.00</span>
+          </div>
+          <div class="summary__row summary__row--total">
+            <span>Total</span>
+            <span id="cart-total">$0.00</span>
+          </div>
+
+          <p class="summary__note">Impuestos incluidos.</p>
+
+          <button class="btn btn--primary btn--block btn--lg" type="button" id="whatsapp-order-btn">
+            Pedir por WhatsApp
+          </button>
+          <a class="btn btn--ghost btn--block" href="catalog.html">Seguir comprando</a>
+        </aside>
+      </div>
+
+      <div class="cart-empty" id="cart-empty">
+        <div class="empty">
+          <div class="empty__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.7 13.4a2 2 0 0 0 2 1.6h9.7a2 2 0 0 0 2-1.6L23 6H6"/></svg>
+          </div>
+          <h2 class="empty__title">Tu carrito está vacío</h2>
+          <p class="empty__text">Todavía no agregaste ninguna gorra. El próximo drop no se espera solo.</p>
+          <a class="btn btn--primary" href="catalog.html">Ver catálogo</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a class="brand" href="index.html">
+            <img src="assets/img/logo.jpeg" alt="Logo de A&Y Caps" width="40" height="40" class="brand__mark" aria-hidden="true">
+            <span class="brand__word">A&YCaps<span class="brand__dot">.</span></span>
+          </a>
+          <p class="footer__about">Gorras de edición limitada para gente que no espera el próximo drop para usarlo.</p>
+        </div>
+        <div>
+          <h2 class="footer__title">Tienda</h2>
+          <ul class="footer__list">
+            <li><a href="catalog.html">Todo el catálogo</a></li>
+            <li><a href="catalog.html?cat=snapback">Snapbacks</a></li>
+            <li><a href="catalog.html?cat=trucker">Truckers</a></li>
+            <li><a href="catalog.html?cat=dad-hat">Dad hats</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="footer__title">Ayuda</h2>
+          <ul class="footer__list">
+            <li><a href="https://wa.me/584120000000?text=Hola%20A%26Y%20Caps%2C%20quisiera%20m%C3%A1s%20informaci%C3%B3n." target="_blank" rel="noopener noreferrer">WhatsApp directo</a></li>
+            <li><a href="cart.html">Mi carrito</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="footer__title">Legal</h2>
+          <ul class="footer__list">
+            <li><a href="#">Términos</a></li>
+            <li><a href="#">Privacidad</a></li>
+            <li><a href="#">Cookies</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>© <span data-year>2026</span> Ana Diaz.</p>
+        <div class="socials">
+          <a href="#" aria-label="A&Y Caps en Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg></a>
+          <a href="#" aria-label="A&Y Caps en X"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 4l16 16M20 4L4 20"/></svg></a>
+          <a href="#" aria-label="A&Y Caps en TikTok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 4c.4 3 2.2 4.8 5 5v3c-2 0-3.7-.7-5-1.9V15a6 6 0 1 1-6-6v3a3 3 0 1 0 3 3V4h3Z"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Botón flotante WhatsApp -->
+  <a class="wa-float" href="https://wa.me/584120000000?text=Hola%20A%26Y%20Caps%2C%20quisiera%20m%C3%A1s%20informaci%C3%B3n." target="_blank" rel="noopener noreferrer" aria-label="Contactar por WhatsApp">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+    </svg>
+    <span class="wa-float__label">WhatsApp</span>
+  </a>
+
+  <div class="toasts" id="toasts" role="status" aria-live="polite"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
